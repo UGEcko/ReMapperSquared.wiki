@@ -3,6 +3,8 @@ Features:
 
 ### WallGrid
 ![image](https://github.com/UGEcko/ReMapperSquared/assets/38820051/03e9a015-e751-492b-a793-db41dce666af)
+![image](https://github.com/UGEcko/ReMapperSquared/assets/38820051/cdace2d8-05cd-41dc-abe4-74295c7e0f0a)
+
 
 | Parameter  | Description |
 | ------------- | ------------- |
